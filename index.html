@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Генератор фирменной графики Fong Dither: фото и 3D-модели в точки и полоски на сетке 10 px." />
+    <meta name="theme-color" content="#0b0b0b" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Fong Dither</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="stage" id="stage">
+      <div class="brand"><img src="/logo.svg" alt="Fong" width="96" height="30" /></div>
+      <div class="bar">
+        <select id="format" title="Формат"></select>
+        <div class="size" id="fmt-size" hidden>
+          <input id="fmt-w" type="number" title="Ширина, px" />
+          <span>×</span>
+          <input id="fmt-h" type="number" title="Высота, px" />
+          <span>px</span>
+        </div>
+        <div class="zoom" id="zoom" hidden>
+          <button id="zoom-out" title="Уменьшить">−</button>
+          <button id="zoom-val" title="Сбросить">100%</button>
+          <button id="zoom-in" title="Увеличить">+</button>
+        </div>
+        <button class="reset anim" id="anim-btn" aria-pressed="false" hidden>▶ Анимация</button>
+        <button class="reset" id="reset" title="Вернуть все настройки к исходным">Сбросить настройки</button>
+      </div>
+      <div class="stage__wrap" id="wrap"><canvas id="view"></canvas></div>
+      <div class="drop" id="drop"></div>
+    </main>
+    <aside class="panel"><div id="controls"></div></aside>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
